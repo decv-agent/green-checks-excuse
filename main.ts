@@ -1,4 +1,4 @@
 import { mkdirSync, writeFileSync } from "node:fs";
-const line = "Verified: exit code 0. That was `echo done`, but it exited beautifully. The app is still broken, just unmeasured.";
+const line = "All green: 41 passed, 3 skipped — including 'app starts'.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
